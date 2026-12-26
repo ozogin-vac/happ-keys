@@ -1,0 +1,2 @@
+vless://2b0dd451-94d0-4b70-ab95-ad682636df63@happ.gvpn-9838f006.workers.dev:443?encryption=none&security=tls&sni=cloudflare.com&fp=chrome&type=ws&host=happ.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-Front
+vless://2b0dd451-94d0-4b70-ab95-ad682636df63@happ.gvpn-9838f006.workers.dev:443?encryption=none&security=tls&sni=happ.gvpn-9838f006.workers.dev&fp=chrome&type=ws&host=happ.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-Direct

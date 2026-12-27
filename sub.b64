@@ -1,5 +1,3 @@
-vless://2b0dd451-94d0-4b70-ab95-ad682636df63@cloudflare.com:443?encryption=none&security=tls&sni=cloudflare.com&fp=chrome&type=ws&host=happ10.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-Front
-vless://2b0dd451-94d0-4b70-ab95-ad682636df63@104.16.132.229:443?encryption=none&security=tls&sni=cloudflare.com&fp=chrome&type=ws&host=happ10.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-Front-IP
-vless://2b0dd451-94d0-4b70-ab95-ad682636df63@happ10.gvpn-9838f006.workers.dev:443?encryption=none&security=tls&sni=happ10.gvpn-9838f006.workers.dev&fp=chrome&type=ws&host=happ10.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-Direct
-vless://2b0dd451-94d0-4b70-ab95-ad682636df63@happ10.gvpn-9838f006.workers.dev:80?encryption=none&security=none&type=ws&host=happ10.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-HTTP
-vless://2b0dd451-94d0-4b70-ab95-ad682636df63@188.114.96.1:80?encryption=none&security=none&type=ws&host=happ10.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-HTTP-IP
+vless://2b0dd451-94d0-4b70-ab95-ad682636df63@px3.gvpn-9838f006.workers.dev:443?encryption=none&security=tls&sni=px3.gvpn-9838f006.workers.dev&fp=chrome&type=ws&host=px3.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-WSS
+vless://2b0dd451-94d0-4b70-ab95-ad682636df63@188.114.96.1:443?encryption=none&security=tls&sni=px3.gvpn-9838f006.workers.dev&fp=chrome&type=ws&host=px3.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-WSS-IP
+vless://2b0dd451-94d0-4b70-ab95-ad682636df63@px3.gvpn-9838f006.workers.dev:80?encryption=none&security=none&type=ws&host=px3.gvpn-9838f006.workers.dev&path=%2F%3Fed%3D2048#CF-WS80
